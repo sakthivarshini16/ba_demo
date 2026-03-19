@@ -1,0 +1,3 @@
+pip install pandas numpy matplotlib statsmodels scikit-learn streamlit
+
+streamlit run dashboard.py
